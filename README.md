@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # TaskFlow — Smart To-Do List & Task Manager
 
 TaskFlow is a modern, responsive To-Do List web application built with React, Vite, Tailwind CSS, and Lucide React. It helps users organize daily tasks efficiently with full CRUD operations, priority levels, categories, due dates, progress tracking, light/dark themes, and persistent LocalStorage storage.
@@ -102,3 +103,6 @@ git push -u origin main
    - Import your `taskflow` GitHub repository.
    - Vercel automatically detects **Vite** (`npm run build` / output directory `dist`).
    - Click **Deploy**.
+=======
+# task-flow
+>>>>>>> 195314117b53463be430b576f93a660d576d09f5
