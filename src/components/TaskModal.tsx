@@ -17,8 +17,8 @@ interface TaskModalProps {
   onSubmit: (data: TaskFormData) => void;
 }
 
-/**
- * Modal dialog for creating a new task or editing an existing task.
+/*
+  Modal dialog for creating a new task or editing an existing task.
  */
 export function TaskModal({
   isOpen,
@@ -222,15 +222,14 @@ export function TaskModal({
                     key={level}
                     type="button"
                     onClick={() => setPriority(level)}
-                    className={`h-10 rounded-xl border text-xs font-semibold transition-all duration-150 whitespace-nowrap ${
-                      isSelected
+                    className={`h-10 rounded-xl border text-xs font-semibold transition-all duration-150 whitespace-nowrap ${isSelected
                         ? level === 'High'
                           ? 'border-rose-600 bg-rose-50 text-rose-700 dark:border-rose-500 dark:bg-rose-950/60 dark:text-rose-300'
                           : level === 'Medium'
-                          ? 'border-amber-500 bg-amber-50 text-amber-700 dark:border-amber-500 dark:bg-amber-950/60 dark:text-amber-300'
-                          : 'border-blue-600 bg-blue-50 text-blue-700 dark:border-blue-500 dark:bg-blue-950/60 dark:text-blue-300'
+                            ? 'border-amber-500 bg-amber-50 text-amber-700 dark:border-amber-500 dark:bg-amber-950/60 dark:text-amber-300'
+                            : 'border-blue-600 bg-blue-50 text-blue-700 dark:border-blue-500 dark:bg-blue-950/60 dark:text-blue-300'
                         : 'border-slate-200 bg-white text-slate-600 hover:bg-slate-50 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-300 dark:hover:bg-slate-700'
-                    }`}
+                      }`}
                   >
                     {level}
                   </button>
